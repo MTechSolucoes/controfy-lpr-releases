@@ -38,4 +38,4 @@ Acesse a aba [Releases](https://github.com/MTechSolucoes/controfy-lpr-releases/r
 
 ## Suporte
 
-Entre em contato pelo WhatsApp **(34) 3234-2426** ou pelo e-mail **luiz@mtech.net.br**.
+Entre em contato pelo WhatsApp **(34) 3234-2426** ou pelo e-mail **suporte@mtech.net.br**.
